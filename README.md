@@ -55,3 +55,4 @@ Sistema de gestión clínica desarrollado con arquitectura de microservicios usa
 ## Swagger
 - http://localhost:8080/swagger-ui.html
 - http://localhost:8081/swagger-ui.html
+- Usuario administrador por defecto: `admin` / `1234`
